@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang chủ - Phan Thanh Như</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("images/hinhnen.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            text-align: center;
+        }
+  
+.logo {
+    position: fixed;
+    top: 15px;
+    left: 15px;
+
+    width: 80px;
+    height: auto;
+
+    z-index: 1000;
+}
+
+h1 {
+    display: inline-block;
+
+    margin-top: 30px;
+    padding: 18px 40px;
+
+    font-size: 46px;
+    font-weight: 900;
+    letter-spacing: 2px;
+
+    font-family: "Times New Roman", Times, serif;
+
+    color: #b30000;                /* đỏ đậm */
+
+    border: 4px solid #ffd700;     /* khung vàng */
+
+    background: rgba(255, 255, 255, 0.8);
+
+    text-shadow:
+        2px 2px 6px rgba(0,0,0,0.45);
+}
+
+
+
+
+/* ===== KHUNG GIỚI THIỆU ===== */
+.intro-box {
+    max-width: 900px;
+    margin: 30px auto 10px;
+    padding: 25px 30px;
+    background: rgba(255,255,255,0.92);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== ĐOẠN GIỚI THIỆU ===== */
+.intro-text {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #333;
+}
+
+.intro-text span {
+    color: #b30000;
+    font-weight: bold;
+}
+
+/* ===== LỢI ÍCH ===== */
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.benefit-item {
+    background: linear-gradient(to right, #ffd700, #ffb300);
+    color: #b30000;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 14px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+        
+
+        .clb a {
+            display: block;
+            padding: 14px;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 12px;
+        }
+
+        .clb a:hover {
+            background: linear-gradient(to right, #ff4b2b, #ff416c);
+        }
+
+        /* ===== MỖI CLB ===== */
+.clb {
+    width: 280px;
+    background: rgba(255,255,255,0.95);
+    border-radius: 18px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+
+    display: flex;              /* QUAN TRỌNG */
+    flex-direction: column;     /* XẾP DỌC */
+}
+
+/* ===== NÚT CLB (LUÔN NẰM TRÊN) ===== */
+.clb a {
+    order: 1;                   /* ÉP NẰM TRÊN ẢNH */
+    display: block;
+    padding: 14px;
+    margin-bottom: 15px;
+    background: linear-gradient(to right, #ff2a2a, #d60000);
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 12px;
+
+    z-index: 2;
+}
+
+/* ===== ẢNH CLB (NẰM DƯỚI – KHÔNG CHE CHỮ) ===== */
+.clb img {
+    order: 2;                   /* LUÔN SAU NÚT */
+    width: 100%;
+    height: 150px;              /* KHÓA CHIỀU CAO */
+    object-fit: cover;
+    border-radius: 14px;
+
+    z-index: 1;
+}
+
+        /* ===== XẾP 3 CLB NẰM NGANG ===== */
+.clb-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+}
+
+.clb {
+    width: 280px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+}
+
+.clb img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.clb h2 {
+    color: #b30000;
+    font-size: 22px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 18px;
+    background: #ffd700;
+    color: #b30000;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.btn:hover {
+    background: #ffcc00;
+}
+/* ===== NÚT ĐĂNG KÍ CLB NỔI BẬT ===== */
+.register-wrapper {
+    margin: 60px 0;
+    text-align: center;
+}
+
+.register-btn {
+    display: inline-block;
+    padding: 22px 40px;
+    font-size: 26px;
+    font-weight: 900;
+    color: white;
+    background: linear-gradient(45deg, #ff0000, #ff9900);
+    text-decoration: none;
+    border-radius: 50px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.8);
+    animation: pulse 1.2s infinite;
+    font-family: "Times New Roman", Times, serif;
+
+}
+
+/* Hiệu ứng nhấp nháy */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(255,0,0,0.6);
+    }
+    50% {
+        transform: scale(1.08);
+        box-shadow: 0 0 40px rgba(255,215,0,0.9);
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 20px rgba(255,0,0,0.6);
+    }
+}
+
+/* Mũi tên nhấp nháy */
+.arrow {
+    font-size: 40px;
+    margin-bottom: 15px;
+    animation: arrowBlink 1s infinite;
+}
+
+@keyframes arrowBlink {
+    0% { opacity: 1; transform: translateY(0); }
+    50% { opacity: 0.3; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+    </style>
+</head>
+
+<body>
+
+  <a href="PhanThanhNhu.html">
+    <img src="images/logo.png" class="logo" alt="Logo">
+  </a>
+
+  <h1>GIỚI THIỆU CÁC CÂU LẠC BỘ</h1>
+<div class="intro-box">
+    <p class="intro-text">
+        Tham gia các <strong>câu lạc bộ</strong> không chỉ giúp học sinh
+        <span>rèn luyện kỹ năng</span> mà còn là nơi để
+        <span>khám phá đam mê</span>, phát triển bản thân và
+        <span>kết nối bạn bè</span>.
+    </p>
+
+    <div class="benefits">
+        <div class="benefit-item">🏆 Phát triển kỹ năng mềm</div>
+        <div class="benefit-item">🤝 Mở rộng mối quan hệ</div>
+        <div class="benefit-item">🎯 Khám phá sở thích – đam mê</div>
+        <div class="benefit-item">💡 Tăng sự tự tin & sáng tạo</div>
+    </div>
+</div>
+
+  <!-- KHUNG CHA XẾP NGANG -->
+  <div class="clb-container">
+
+      <div class="clb">
+          <a href="thethao.html">Câu lạc bộ Thể thao</a>
+          <img src="images/thethao.jpg" alt="Câu lạc bộ Thể thao">
+      </div>
+
+      <div class="clb">
+          <a href="truyenthong.html">Câu lạc bộ Truyền thông</a>
+          <img src="images/truyenthong.jpg" alt="Câu lạc bộ Truyền thông">
+      </div>
+
+      <div class="clb">
+          <a href="thiennguyen.html">Câu lạc bộ Thiện nguyện</a>
+          <img src="images/vlt.jpg" alt="Câu lạc bộ Thiện nguyện">
+      </div>
+
+  </div>
+
+ 
+<div class="register-wrapper">
+    <div class="arrow">⬇⬇⬇</div>
+    <a href="dang_ki.html" class="register-btn">
+        ĐĂNG KÍ THAM GIA CÂU LẠC BỘ
+    </a>
+</div>
+
+</body>
+
+</html>
